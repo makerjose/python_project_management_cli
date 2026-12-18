@@ -1,0 +1,3 @@
+# Runtime dependencies for the project management CLI.
+rich>=13.7.0
+python-dateutil>=2.8.2
