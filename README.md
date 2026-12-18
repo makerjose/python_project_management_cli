@@ -123,6 +123,7 @@ Pipfile            pipenv dependencies
 
 ## Known issues
 
+- The JSON files are not locked. Two processes that save at the same time can overwrite each other.
 - User names and project titles are unique without regard to case. `Alex` and `alex` cannot both exist. Task titles must be unique inside a single project so `complete-task --title` can find one task.
 - There is no login. Anyone who can run the CLI and read the data directory can change the records.
 - Email checking uses a practical pattern. It does not implement the full email specification.
